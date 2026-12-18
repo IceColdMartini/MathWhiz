@@ -13,6 +13,7 @@
 
 ## Table of Contents
 
+
 - [Game Rules & Mechanics](#game-rules--mechanics)
 - [AI Architecture & Heuristic](#ai-architecture--heuristic)
 - [Features](#features)
