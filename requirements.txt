@@ -1,0 +1,6 @@
+# Core dependency for audio effects (optional fallback supported in GUI)
+pygame>=2.5.0
+
+# Only required if running the archived DP reference script (archive/reference_dp_game/main.py)
+# numpy>=1.24.0
+# matplotlib>=3.7.0
